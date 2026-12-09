@@ -1,7 +1,7 @@
 # Steady (Time Management App, beta v2)
 
 <p align="center">
-  <img src="docs/icons/icon-192.png" alt="Steady app icon" width="96" height="96">
+  <img src="steady-main/docs/icons/icon-192.png" alt="Steady app icon" width="96" height="96">
 </p>
 
 <p align="center">
